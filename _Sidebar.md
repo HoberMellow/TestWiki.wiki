@@ -1,7 +1,7 @@
 <ul>
-  <li>[Home](https://github.com/HoberMellow/TestWiki/wiki/Home)
+  <li>
     <ul>
-      <li>Sub-page</li>
+      <li>[Home](https://github.com/HoberMellow/TestWiki/wiki/Home)</li>
       <li>Sub-page two</li>
     </ul>
   </li>
